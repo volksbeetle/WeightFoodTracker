@@ -1,0 +1,520 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000001282B2A1C00000001 /* WeightFoodTrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000282B2A1C00000001 /* WeightFoodTrackerApp.swift */; };
+		A1000003282B2A1C00000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000002282B2A1C00000001 /* ContentView.swift */; };
+		A1000005282B2A1D00000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000004282B2A1D00000001 /* Assets.xcassets */; };
+		A1000009282B2A1D00000001 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000008282B2A1D00000001 /* Preview Assets.xcassets */; };
+		A1000010282B2A1C00000010 /* Weight+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000F282B2A1C00000010 /* Weight+CoreDataClass.swift */; };
+		A1000011282B2A1C00000011 /* Weight+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000E282B2A1C00000011 /* Weight+CoreDataProperties.swift */; };
+		A1000012282B2A1C00000012 /* FoodEntry+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000D282B2A1C00000012 /* FoodEntry+CoreDataClass.swift */; };
+		A1000013282B2A1C00000013 /* FoodEntry+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000C282B2A1C00000013 /* FoodEntry+CoreDataProperties.swift */; };
+		A1000014282B2A1C00000014 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000B282B2A1C00000014 /* PersistenceController.swift */; };
+		A1000015282B2A1C00000015 /* FoodRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100000A282B2A1C00000015 /* FoodRecognitionService.swift */; };
+		A1000016282B2A1C00000016 /* CalorieDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000019282B2A1C00000016 /* CalorieDatabase.swift */; };
+		A1000017282B2A1C00000017 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000018282B2A1C00000017 /* Extensions.swift */; };
+		A1000020282B2A1C00000020 /* WeightViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001F282B2A1C00000020 /* WeightViewModel.swift */; };
+		A1000021282B2A1C00000021 /* FoodViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001E282B2A1C00000021 /* FoodViewModel.swift */; };
+		A1000022282B2A1C00000022 /* CameraViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100001D282B2A1C00000022 /* CameraViewModel.swift */; };
+		A1000030282B2A1C00000030 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002F282B2A1C00000030 /* DashboardView.swift */; };
+		A1000031282B2A1C00000031 /* WeightListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002E282B2A1C00000031 /* WeightListView.swift */; };
+		A1000032282B2A1C00000032 /* AddWeightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002D282B2A1C00000032 /* AddWeightView.swift */; };
+		A1000033282B2A1C00000033 /* WeightChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002C282B2A1C00000033 /* WeightChartView.swift */; };
+		A1000034282B2A1C00000034 /* FoodLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002B282B2A1C00000034 /* FoodLogView.swift */; };
+		A1000035282B2A1C00000035 /* AddFoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100002A282B2A1C00000035 /* AddFoodView.swift */; };
+		A1000036282B2A1C00000036 /* FoodDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000029282B2A1C00000036 /* FoodDetailView.swift */; };
+		A1000037282B2A1C00000037 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000028282B2A1C00000037 /* CameraView.swift */; };
+		A1000038282B2A1C00000038 /* FoodRecognitionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000027282B2A1C00000038 /* FoodRecognitionView.swift */; };
+		A1000040282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = A100003F282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A0FFFFFD282B2A1C00000001 /* WeightFoodTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeightFoodTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1000000282B2A1C00000001 /* WeightFoodTrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightFoodTrackerApp.swift; sourceTree = "<group>"; };
+		A1000002282B2A1C00000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1000004282B2A1D00000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1000008282B2A1D00000001 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A100000A282B2A1C00000015 /* FoodRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodRecognitionService.swift; sourceTree = "<group>"; };
+		A100000B282B2A1C00000014 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		A100000C282B2A1C00000013 /* FoodEntry+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FoodEntry+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		A100000D282B2A1C00000012 /* FoodEntry+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FoodEntry+CoreDataClass.swift"; sourceTree = "<group>"; };
+		A100000E282B2A1C00000011 /* Weight+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Weight+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		A100000F282B2A1C00000010 /* Weight+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Weight+CoreDataClass.swift"; sourceTree = "<group>"; };
+		A1000018282B2A1C00000017 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		A1000019282B2A1C00000016 /* CalorieDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalorieDatabase.swift; sourceTree = "<group>"; };
+		A100001D282B2A1C00000022 /* CameraViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraViewModel.swift; sourceTree = "<group>"; };
+		A100001E282B2A1C00000021 /* FoodViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodViewModel.swift; sourceTree = "<group>"; };
+		A100001F282B2A1C00000020 /* WeightViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightViewModel.swift; sourceTree = "<group>"; };
+		A1000027282B2A1C00000038 /* FoodRecognitionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodRecognitionView.swift; sourceTree = "<group>"; };
+		A1000028282B2A1C00000037 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		A1000029282B2A1C00000036 /* FoodDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodDetailView.swift; sourceTree = "<group>"; };
+		A100002A282B2A1C00000035 /* AddFoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddFoodView.swift; sourceTree = "<group>"; };
+		A100002B282B2A1C00000034 /* FoodLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodLogView.swift; sourceTree = "<group>"; };
+		A100002C282B2A1C00000033 /* WeightChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightChartView.swift; sourceTree = "<group>"; };
+		A100002D282B2A1C00000032 /* AddWeightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddWeightView.swift; sourceTree = "<group>"; };
+		A100002E282B2A1C00000031 /* WeightListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightListView.swift; sourceTree = "<group>"; };
+		A100002F282B2A1C00000030 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		A100003E282B2A1C00000040 /* WeightFoodTracker.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = WeightFoodTracker.xcdatamodel; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A0FFFFFA282B2A1C00000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A0FFFFF4282B2A1C00000001 = {
+			isa = PBXGroup;
+			children = (
+				A0FFFFFF282B2A1C00000001 /* WeightFoodTracker */,
+				A0FFFFFE282B2A1C00000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A0FFFFFE282B2A1C00000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A0FFFFFD282B2A1C00000001 /* WeightFoodTracker.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A0FFFFFF282B2A1C00000001 /* WeightFoodTracker */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000282B2A1C00000001 /* WeightFoodTrackerApp.swift */,
+				A1000050282B2A1C00000050 /* Models */,
+				A1000051282B2A1C00000051 /* ViewModels */,
+				A1000052282B2A1C00000052 /* Views */,
+				A1000053282B2A1C00000053 /* Services */,
+				A1000054282B2A1C00000054 /* Utilities */,
+				A1000004282B2A1D00000001 /* Assets.xcassets */,
+				A1000007282B2A1D00000001 /* Preview Content */,
+			);
+			path = WeightFoodTracker;
+			sourceTree = "<group>";
+		};
+		A1000007282B2A1D00000001 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A1000008282B2A1D00000001 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		A1000050282B2A1C00000050 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A100000F282B2A1C00000010 /* Weight+CoreDataClass.swift */,
+				A100000E282B2A1C00000011 /* Weight+CoreDataProperties.swift */,
+				A100000D282B2A1C00000012 /* FoodEntry+CoreDataClass.swift */,
+				A100000C282B2A1C00000013 /* FoodEntry+CoreDataProperties.swift */,
+				A100003F282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1000051282B2A1C00000051 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A100001F282B2A1C00000020 /* WeightViewModel.swift */,
+				A100001E282B2A1C00000021 /* FoodViewModel.swift */,
+				A100001D282B2A1C00000022 /* CameraViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A1000052282B2A1C00000052 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000002282B2A1C00000001 /* ContentView.swift */,
+				A1000055282B2A1C00000055 /* Dashboard */,
+				A1000056282B2A1C00000056 /* Weight */,
+				A1000057282B2A1C00000057 /* Food */,
+				A1000058282B2A1C00000058 /* Camera */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A1000053282B2A1C00000053 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A100000B282B2A1C00000014 /* PersistenceController.swift */,
+				A100000A282B2A1C00000015 /* FoodRecognitionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A1000054282B2A1C00000054 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A1000019282B2A1C00000016 /* CalorieDatabase.swift */,
+				A1000018282B2A1C00000017 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A1000055282B2A1C00000055 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				A100002F282B2A1C00000030 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		A1000056282B2A1C00000056 /* Weight */ = {
+			isa = PBXGroup;
+			children = (
+				A100002E282B2A1C00000031 /* WeightListView.swift */,
+				A100002D282B2A1C00000032 /* AddWeightView.swift */,
+				A100002C282B2A1C00000033 /* WeightChartView.swift */,
+			);
+			path = Weight;
+			sourceTree = "<group>";
+		};
+		A1000057282B2A1C00000057 /* Food */ = {
+			isa = PBXGroup;
+			children = (
+				A100002B282B2A1C00000034 /* FoodLogView.swift */,
+				A100002A282B2A1C00000035 /* AddFoodView.swift */,
+				A1000029282B2A1C00000036 /* FoodDetailView.swift */,
+			);
+			path = Food;
+			sourceTree = "<group>";
+		};
+		A1000058282B2A1C00000058 /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				A1000028282B2A1C00000037 /* CameraView.swift */,
+				A1000027282B2A1C00000038 /* FoodRecognitionView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0FFFFFC282B2A1C00000001 /* WeightFoodTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A100000C282B2A1D00000001 /* Build configuration list for PBXNativeTarget "WeightFoodTracker" */;
+			buildPhases = (
+				A0FFFFF9282B2A1C00000001 /* Sources */,
+				A0FFFFFA282B2A1C00000001 /* Frameworks */,
+				A0FFFFFB282B2A1C00000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WeightFoodTracker;
+			productName = WeightFoodTracker;
+			productReference = A0FFFFFD282B2A1C00000001 /* WeightFoodTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0FFFFF5282B2A1C00000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A0FFFFFC282B2A1C00000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A0FFFFF8282B2A1C00000001 /* Build configuration list for PBXProject "WeightFoodTracker" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A0FFFFF4282B2A1C00000001;
+			productRefGroup = A0FFFFFE282B2A1C00000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0FFFFFC282B2A1C00000001 /* WeightFoodTracker */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A0FFFFFB282B2A1C00000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000009282B2A1D00000001 /* Preview Assets.xcassets in Resources */,
+				A1000005282B2A1D00000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A0FFFFF9282B2A1C00000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001282B2A1C00000001 /* WeightFoodTrackerApp.swift in Sources */,
+				A1000003282B2A1C00000001 /* ContentView.swift in Sources */,
+				A1000010282B2A1C00000010 /* Weight+CoreDataClass.swift in Sources */,
+				A1000011282B2A1C00000011 /* Weight+CoreDataProperties.swift in Sources */,
+				A1000012282B2A1C00000012 /* FoodEntry+CoreDataClass.swift in Sources */,
+				A1000013282B2A1C00000013 /* FoodEntry+CoreDataProperties.swift in Sources */,
+				A1000014282B2A1C00000014 /* PersistenceController.swift in Sources */,
+				A1000015282B2A1C00000015 /* FoodRecognitionService.swift in Sources */,
+				A1000016282B2A1C00000016 /* CalorieDatabase.swift in Sources */,
+				A1000017282B2A1C00000017 /* Extensions.swift in Sources */,
+				A1000020282B2A1C00000020 /* WeightViewModel.swift in Sources */,
+				A1000021282B2A1C00000021 /* FoodViewModel.swift in Sources */,
+				A1000022282B2A1C00000022 /* CameraViewModel.swift in Sources */,
+				A1000030282B2A1C00000030 /* DashboardView.swift in Sources */,
+				A1000031282B2A1C00000031 /* WeightListView.swift in Sources */,
+				A1000032282B2A1C00000032 /* AddWeightView.swift in Sources */,
+				A1000033282B2A1C00000033 /* WeightChartView.swift in Sources */,
+				A1000034282B2A1C00000034 /* FoodLogView.swift in Sources */,
+				A1000035282B2A1C00000035 /* AddFoodView.swift in Sources */,
+				A1000036282B2A1C00000036 /* FoodDetailView.swift in Sources */,
+				A1000037282B2A1C00000037 /* CameraView.swift in Sources */,
+				A1000038282B2A1C00000038 /* FoodRecognitionView.swift in Sources */,
+				A1000040282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A100000A282B2A1D00000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A100000B282B2A1D00000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A100000D282B2A1D00000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeightFoodTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to take photos of food for calorie estimation.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app accesses your photo library to select food photos for calorie estimation.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WeightFoodTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A100000E282B2A1D00000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WeightFoodTracker/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to take photos of food for calorie estimation.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app accesses your photo library to select food photos for calorie estimation.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.WeightFoodTracker;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A0FFFFF8282B2A1C00000001 /* Build configuration list for PBXProject "WeightFoodTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000A282B2A1D00000001 /* Debug */,
+				A100000B282B2A1D00000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A100000C282B2A1D00000001 /* Build configuration list for PBXNativeTarget "WeightFoodTracker" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A100000D282B2A1D00000001 /* Debug */,
+				A100000E282B2A1D00000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		A100003F282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				A100003E282B2A1C00000040 /* WeightFoodTracker.xcdatamodel */,
+			);
+			currentVersion = A100003E282B2A1C00000040 /* WeightFoodTracker.xcdatamodel */;
+			path = WeightFoodTracker.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = A0FFFFF5282B2A1C00000001 /* Project object */;
+}
