@@ -35,7 +35,7 @@ enum OpenAIServiceError: LocalizedError {
 class OpenAIService {
 
     private let endpoint = "https://api.openai.com/v1/chat/completions"
-    private let model = "gpt-4o"
+    private let model = "gpt-5"
 
     func analyzeFood(
         image: UIImage,
