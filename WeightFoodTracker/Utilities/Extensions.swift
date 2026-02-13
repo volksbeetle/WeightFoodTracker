@@ -174,4 +174,12 @@ extension UIImage {
         let newSize = CGSize(width: size.width * scale, height: size.height * scale)
         return resized(to: newSize)
     }
+
+    func resizedForAPI(maxDimension: CGFloat = 512) -> UIImage? {
+        let currentMax = max(size.width, size.height)
+        guard currentMax > maxDimension else { return self }
+        let scale = maxDimension / currentMax
+        let newSize = CGSize(width: size.width * scale, height: size.height * scale)
+        return resized(to: newSize)
+    }
 }

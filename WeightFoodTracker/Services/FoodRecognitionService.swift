@@ -13,8 +13,10 @@ class FoodRecognitionService: ObservableObject {
     @Published var confidence: Double = 0.0
     @Published var isProcessing: Bool = false
     @Published var errorMessage: String?
+    @Published var estimatedCalories: Int?
 
     private var request: VNCoreMLRequest?
+    private let openAIService = OpenAIService()
 
     init() {
         setupVision()
@@ -50,9 +52,28 @@ class FoodRecognitionService: ObservableObject {
         recognizedFood = nil
         confidence = 0.0
         errorMessage = nil
+        estimatedCalories = nil
 
-        DispatchQueue.global(qos: .userInitiated).async { [weak self] in
-            self?.performClassification(on: cgImage)
+        if KeychainHelper.hasApiKey {
+            classifyWithOpenAI(image)
+        } else {
+            DispatchQueue.global(qos: .userInitiated).async { [weak self] in
+                self?.performClassification(on: cgImage)
+            }
+        }
+    }
+
+    private func classifyWithOpenAI(_ image: UIImage) {
+        openAIService.analyzeFood(image: image) { [weak self] result in
+            self?.isProcessing = false
+            switch result {
+            case .success(let foodResult):
+                self?.recognizedFood = foodResult.foodName
+                self?.confidence = foodResult.confidence
+                self?.estimatedCalories = foodResult.estimatedCalories
+            case .failure(let error):
+                self?.errorMessage = error.localizedDescription
+            }
         }
     }
 

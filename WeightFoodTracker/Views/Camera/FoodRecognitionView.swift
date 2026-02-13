@@ -9,6 +9,7 @@ struct FoodRecognitionView: View {
     let image: UIImage?
     let recognizedFood: String?
     let confidence: Double
+    let estimatedCalories: Int?
 
     let onSave: (String, Int, MealType) -> Void
     let onCancel: () -> Void
@@ -96,7 +97,19 @@ struct FoodRecognitionView: View {
 
                 Spacer()
 
-                if let suggestedCalories = CalorieDatabase.getCalories(for: food) {
+                if let aiCalories = estimatedCalories, aiCalories > 0 {
+                    VStack(alignment: .trailing) {
+                        Text("Est. Calories:")
+                            .font(.caption)
+                            .foregroundColor(.secondary)
+                        Text("\(aiCalories) cal")
+                            .font(.title3.bold())
+                            .foregroundColor(.green)
+                        Text("AI estimate")
+                            .font(.caption2)
+                            .foregroundColor(.secondary)
+                    }
+                } else if let suggestedCalories = CalorieDatabase.getCalories(for: food) {
                     VStack(alignment: .trailing) {
                         Text("Est. Calories:")
                             .font(.caption)
@@ -104,6 +117,9 @@ struct FoodRecognitionView: View {
                         Text("\(suggestedCalories) cal")
                             .font(.title3.bold())
                             .foregroundColor(.green)
+                        Text("Database estimate")
+                            .font(.caption2)
+                            .foregroundColor(.secondary)
                     }
                 }
             }
@@ -228,7 +244,9 @@ struct FoodRecognitionView: View {
     private func setupInitialValues() {
         if let food = recognizedFood {
             foodName = food
-            if let suggestedCalories = CalorieDatabase.getCalories(for: food) {
+            if let aiCalories = estimatedCalories, aiCalories > 0 {
+                calories = aiCalories
+            } else if let suggestedCalories = CalorieDatabase.getCalories(for: food) {
                 calories = suggestedCalories
             }
         }
@@ -252,6 +270,7 @@ struct FoodRecognitionView: View {
         image: nil,
         recognizedFood: "Apple",
         confidence: 0.85,
+        estimatedCalories: 95,
         onSave: { _, _, _ in },
         onCancel: {}
     )

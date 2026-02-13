@@ -32,6 +32,9 @@
 		A1000037282B2A1C00000037 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000028282B2A1C00000037 /* CameraView.swift */; };
 		A1000038282B2A1C00000038 /* FoodRecognitionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000027282B2A1C00000038 /* FoodRecognitionView.swift */; };
 		A1000040282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = A100003F282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld */; };
+		A1000060282B2A1C00000060 /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = A100005F282B2A1C00000060 /* KeychainHelper.swift */; };
+		A1000062282B2A1C00000062 /* OpenAIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000061282B2A1C00000062 /* OpenAIService.swift */; };
+		A1000064282B2A1C00000064 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000063282B2A1C00000064 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -61,6 +64,9 @@
 		A100002E282B2A1C00000031 /* WeightListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightListView.swift; sourceTree = "<group>"; };
 		A100002F282B2A1C00000030 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
 		A100003E282B2A1C00000040 /* WeightFoodTracker.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = WeightFoodTracker.xcdatamodel; sourceTree = "<group>"; };
+		A100005F282B2A1C00000060 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		A1000061282B2A1C00000062 /* OpenAIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIService.swift; sourceTree = "<group>"; };
+		A1000063282B2A1C00000064 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -143,8 +149,17 @@
 				A1000056282B2A1C00000056 /* Weight */,
 				A1000057282B2A1C00000057 /* Food */,
 				A1000058282B2A1C00000058 /* Camera */,
+				A1000065282B2A1C00000065 /* Settings */,
 			);
 			path = Views;
+			sourceTree = "<group>";
+		};
+		A1000065282B2A1C00000065 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A1000063282B2A1C00000064 /* SettingsView.swift */,
+			);
+			path = Settings;
 			sourceTree = "<group>";
 		};
 		A1000053282B2A1C00000053 /* Services */ = {
@@ -152,6 +167,7 @@
 			children = (
 				A100000B282B2A1C00000014 /* PersistenceController.swift */,
 				A100000A282B2A1C00000015 /* FoodRecognitionService.swift */,
+				A1000061282B2A1C00000062 /* OpenAIService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -161,6 +177,7 @@
 			children = (
 				A1000019282B2A1C00000016 /* CalorieDatabase.swift */,
 				A1000018282B2A1C00000017 /* Extensions.swift */,
+				A100005F282B2A1C00000060 /* KeychainHelper.swift */,
 			);
 			path = Utilities;
 			sourceTree = "<group>";
@@ -295,6 +312,9 @@
 				A1000037282B2A1C00000037 /* CameraView.swift in Sources */,
 				A1000038282B2A1C00000038 /* FoodRecognitionView.swift in Sources */,
 				A1000040282B2A1C00000040 /* WeightFoodTracker.xcdatamodeld in Sources */,
+				A1000060282B2A1C00000060 /* KeychainHelper.swift in Sources */,
+				A1000062282B2A1C00000062 /* OpenAIService.swift in Sources */,
+				A1000064282B2A1C00000064 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

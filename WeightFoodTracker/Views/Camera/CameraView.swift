@@ -25,6 +25,13 @@ struct CameraView: View {
             }
             .padding()
             .navigationTitle("Scan Food")
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    NavigationLink(destination: SettingsView()) {
+                        Image(systemName: "gearshape")
+                    }
+                }
+            }
             .sheet(isPresented: $cameraViewModel.showImagePicker) {
                 ImagePicker(
                     image: $cameraViewModel.capturedImage,
@@ -36,6 +43,7 @@ struct CameraView: View {
                     image: cameraViewModel.capturedImage,
                     recognizedFood: recognitionService.recognizedFood,
                     confidence: recognitionService.confidence,
+                    estimatedCalories: recognitionService.estimatedCalories,
                     onSave: { name, calories, mealType in
                         foodViewModel.addFoodEntry(
                             name: name,
